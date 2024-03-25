@@ -1,4 +1,3 @@
-Welcome to the deiadventures wiki!
 
 ## To Do:
 ### Coalitions:
